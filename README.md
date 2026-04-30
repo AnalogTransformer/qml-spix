@@ -29,14 +29,16 @@ Implements the core Spix-style automation flow, plus Python-first helpers for co
 ## Install
 
 ```bash
-pip install qml-spix
+python -m pip install "qml-spix @ git+https://github.com/AnalogTransformer/qml-spix.git"
 
 # With visual regression support:
-pip install "qml-spix[visual]"
+python -m pip install "qml-spix[visual] @ git+https://github.com/AnalogTransformer/qml-spix.git"
 
 # With dev/test dependencies:
-pip install "qml-spix[dev]"
+python -m pip install "qml-spix[dev] @ git+https://github.com/AnalogTransformer/qml-spix.git"
 ```
+
+The package is not on PyPI yet, so install from GitHub for now.
 
 Requires Python 3.9+ and PySide6.
 
