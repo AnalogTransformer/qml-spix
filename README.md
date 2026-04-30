@@ -40,6 +40,12 @@ python -m pip install "qml-spix[dev] @ git+https://github.com/AnalogTransformer/
 
 The package is not on PyPI yet, so install from GitHub for now.
 
+Install extras:
+
+- No extra: core `SpixServer`/`SpixClient` automation.
+- `[visual]`: adds Pillow and numpy for screenshot comparison helpers.
+- `[dev]`: adds pytest/pytest-qt plus visual dependencies for running this repo's tests.
+
 Requires Python 3.9+ and PySide6.
 
 ## Quick Start
