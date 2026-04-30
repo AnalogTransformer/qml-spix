@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qml-spix"
+version = "0.2.0"
+description = "Pure-Python Spix-compatible XML-RPC server for PySide6 GUI automation"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+    { name = "Michael Stevenson" },
+]
+keywords = ["qt", "qml", "pyside6", "testing", "gui-automation", "spix", "xml-rpc"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Testing",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "PySide6>=6.8.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/AnalogTransformer/qml-spix"
+Documentation = "https://github.com/AnalogTransformer/qml-spix#readme"
+Repository = "https://github.com/AnalogTransformer/qml-spix"
+
+[project.optional-dependencies]
+visual = ["Pillow>=10.0", "numpy>=1.24"]
+dev = [
+    "pytest>=8.0",
+    "pytest-qt>=4.4",
+    "Pillow>=10.0",
+    "numpy>=1.24",
+]
+
+[tool.setuptools.packages.find]
+include = ["qml_spix*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+qt_api = "pyside6"
+markers = [
+    "spix: mark test as requiring a running Spix server",
+    "spix_inprocess: configure in-process Spix fixture (create_app, app_kwargs)",
+]
